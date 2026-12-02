@@ -12,4 +12,4 @@ for line in id_list:
 top_three = sorted(id_dict.items(), key=lambda item: item[1], reverse=False)[:3]
 
 for id_val, count in top_three:
-    print(f"{id_val}: {count}")
+    print(f"{id_val}")
