@@ -1,4 +1,4 @@
-id_list = open("day1-idlist.txt", "r")
+id_list = open("day1-idlist.txt")
 
 id_dict = {}
 
